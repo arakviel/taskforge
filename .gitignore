@@ -1,24 +1,7 @@
-# Python
+# Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[cod]
 *$py.class
-*.so
-.Python
-build/
-develop-eggs/
-dist/
-downloads/
-eggs/
-.eggs/
-lib/
-lib64/
-parts/
-sdist/
-var/
-wheels/
-*.egg-info/
-.installed.cfg
-*.egg
 
 # Virtual environments
 .venv/
@@ -26,21 +9,11 @@ venv/
 ENV/
 env/
 
-# IDE
-.vscode/
+# IDE / Editor configuration
 .idea/
-*.swp
-*.swo
-*~
+.vscode/
 
-# OS
-.DS_Store
-Thumbs.db
-
-# uv
-.uv/
-uv.lock
-
-# Environment variables
-.env
-.env.local
+# Build and distribution files
+dist/
+build/
+*.egg-info/
